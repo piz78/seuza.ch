@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>seuza.ch – Martin Webers Lab</title>
+  <meta name="description" content="seuza.ch ist das Lab von Martin Weber. Hier entstehen kleine Web-Projekte und Experimente, zum Beispiel Zahlenquadrate zum Lernen.">
+  <meta name="author" content="Martin Weber">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#51a5ff">
+  <link rel="canonical" href="https://seuza.ch/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="seuza.ch">
+  <meta property="og:title" content="seuza.ch – Martin Webers Lab">
+  <meta property="og:description" content="Das Lab von Martin Weber: kleine Web-Projekte und Experimente.">
+  <meta property="og:url" content="https://seuza.ch/">
+  <meta property="og:locale" content="de_CH">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="seuza.ch – Martin Webers Lab">
+  <meta name="twitter:description" content="Das Lab von Martin Weber: kleine Web-Projekte und Experimente.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AA%3C/text%3E%3C/svg%3E">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://seuza.ch/#website",
+        "url": "https://seuza.ch/",
+        "name": "seuza.ch",
+        "description": "Das Lab von Martin Weber.",
+        "inLanguage": "de-CH",
+        "author": { "@id": "https://martinweber.com/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://martinweber.com/#person",
+        "name": "Martin Weber",
+        "url": "https://martinweber.com/"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #eef3f9;
+      --card: #fff;
+      --text: #444;
+      --muted: #6b7785;
+      --accent: #2f8ae6;
+      --accent-soft: #51a5ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12161c;
+        --card: #1c222b;
+        --text: #dde3ea;
+        --muted: #98a3b0;
+        --accent: #51a5ff;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border-radius: 16px;
+      padding: 40px 32px 32px;
+      box-shadow: 0 10px 30px rgba(20, 40, 70, .12);
+      border-top: 5px solid var(--accent-soft);
+    }
+    h1 { font-size: 2.5rem; font-weight: 600; line-height: 1.2; margin-bottom: 16px; }
+    p { font-size: 1.15rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+    .cta {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .cta:hover, .cta:focus-visible {
+      text-decoration: none;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(47, 138, 230, .35);
+    }
+    footer { margin-top: 28px; font-size: .85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <header>
+        <h1>seuza.ch</h1>
+      </header>
+      <p>seuza.ch ist das Lab von <a href="https://martinweber.com/" rel="author">Martin Weber</a>.</p>
+      <a class="cta" href="https://zahlenquadrat.ch/">➡ Zahlenquadrate lernen!</a>
+      <footer>&copy; Martin Weber</footer>
+    </article>
+  </main>
+</body>
+</html>
