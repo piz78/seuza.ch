@@ -4,7 +4,7 @@ Statische Startseite von [seuza.ch](https://seuza.ch/), dem Lab von [Martin Webe
 
 ## Inhalt
 
-- `index.html`: Einzelne, in sich geschlossene Seite (HTML + CSS inline, kein Build-Schritt).
+- `public/index.html`: Einzelne, in sich geschlossene Seite (HTML + CSS inline, kein Build-Schritt).
 
 ## Features
 
@@ -14,10 +14,20 @@ Statische Startseite von [seuza.ch](https://seuza.ch/), dem Lab von [Martin Webe
 ## Lokal ansehen
 
 ```sh
-python3 -m http.server 8000
+python3 -m http.server 8000 --directory public
 # http://localhost:8000
 ```
 
-## Deployment
+## Deployment (Cloudflare Worker)
 
-Die Dateien werden unverändert auf den Webserver von `seuza.ch` ausgeliefert.
+Die Seite wird als Worker mit Static Assets ausgeliefert.
+
+Direkt aus Git: In Cloudflare unter *Workers & Pages* → *Create* → *Import a repository* das Repo `piz78/seuza.ch` wählen, Branch `main`. Build-Befehl leer lassen, Deploy-Befehl `npx wrangler deploy`. Danach deployt jeder Push auf `main` automatisch. Der Worker-Name in Cloudflare muss dem `name` in `wrangler.jsonc` (`seuza-ch`) entsprechen.
+
+Manuell:
+
+```sh
+npx wrangler deploy
+```
+
+Die Domain `seuza.ch` wird im Cloudflare-Dashboard unter *Settings* → *Domains & Routes* mit dem Worker verbunden.
