@@ -108,6 +108,14 @@
       transform: translateY(-2px);
       box-shadow: 0 6px 16px rgba(47, 138, 230, .35);
     }
+    .about {
+      list-style: none;
+      margin-top: 20px;
+      font-size: .9rem;
+      color: var(--muted);
+    }
+    .about li + li { margin-top: 6px; }
+    .about strong { color: var(--text); font-weight: 600; }
     footer { margin-top: 28px; font-size: .85rem; color: var(--muted); }
   </style>
 </head>
@@ -122,6 +130,10 @@
         <a class="cta" href="https://zahlenquadrat.ch/">➡ Zahlenquadrate lernen!</a>
         <a class="cta" href="https://meinwuns.ch/">➡ meinwuns.ch</a>
       </nav>
+      <ul class="about">
+        <li><strong>zahlenquadrat.ch:</strong> Zahlenquadrate spielerisch lernen und üben.</li>
+        <li><strong>meinwuns.ch:</strong> Wunschlisten erstellen und mit Familie und Freunden teilen.</li>
+      </ul>
       <footer>&copy; Martin Weber</footer>
     </article>
   </main>
