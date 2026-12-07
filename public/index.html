@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>seuza.ch – Martin Webers Lab</title>
-  <meta name="description" content="seuza.ch ist das Lab von Martin Weber. Hier entstehen kleine Web-Projekte und Experimente, zum Beispiel Zahlenquadrate zum Lernen.">
+  <meta name="description" content="seuza.ch ist das Lab von Martin Weber. Hier entstehen kleine Web-Projekte wie zahlenquadrat.ch zum Lernen von Zahlenquadraten und meinwuns.ch für Wunschlisten.">
   <meta name="author" content="Martin Weber">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#51a5ff">
@@ -13,12 +13,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="seuza.ch">
   <meta property="og:title" content="seuza.ch – Martin Webers Lab">
-  <meta property="og:description" content="Das Lab von Martin Weber: kleine Web-Projekte und Experimente.">
+  <meta property="og:description" content="Das Lab von Martin Weber: kleine Web-Projekte wie zahlenquadrat.ch und meinwuns.ch.">
   <meta property="og:url" content="https://seuza.ch/">
   <meta property="og:locale" content="de_CH">
+  <link rel="sitemap" type="application/xml" href="https://seuza.ch/sitemap.xml">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="seuza.ch – Martin Webers Lab">
-  <meta name="twitter:description" content="Das Lab von Martin Weber: kleine Web-Projekte und Experimente.">
+  <meta name="twitter:description" content="Das Lab von Martin Weber: kleine Web-Projekte wie zahlenquadrat.ch und meinwuns.ch.">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AA%3C/text%3E%3C/svg%3E">
 
@@ -34,6 +35,41 @@
         "description": "Das Lab von Martin Weber.",
         "inLanguage": "de-CH",
         "author": { "@id": "https://martinweber.com/#person" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://seuza.ch/#webpage",
+        "url": "https://seuza.ch/",
+        "name": "seuza.ch – Martin Webers Lab",
+        "inLanguage": "de-CH",
+        "isPartOf": { "@id": "https://seuza.ch/#website" },
+        "author": { "@id": "https://martinweber.com/#person" },
+        "mainEntity": {
+          "@type": "ItemList",
+          "name": "Projekte",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "WebSite",
+                "name": "zahlenquadrat.ch",
+                "url": "https://zahlenquadrat.ch/",
+                "description": "Zahlenquadrate spielerisch lernen und üben."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "WebSite",
+                "name": "meinwuns.ch",
+                "url": "https://meinwuns.ch/",
+                "description": "Wunschlisten erstellen und mit Familie und Freunden teilen."
+              }
+            }
+          ]
+        }
       },
       {
         "@type": "Person",
@@ -88,11 +124,11 @@
     p { font-size: 1.15rem; }
     a { color: var(--accent); text-decoration: none; }
     a:hover, a:focus-visible { text-decoration: underline; }
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
+    .projects {
+      list-style: none;
       margin-top: 28px;
+      display: grid;
+      gap: 20px;
     }
     .cta {
       display: inline-block;
@@ -109,13 +145,10 @@
       box-shadow: 0 6px 16px rgba(47, 138, 230, .35);
     }
     .about {
-      list-style: none;
-      margin-top: 20px;
+      margin-top: 8px;
       font-size: .9rem;
       color: var(--muted);
     }
-    .about li + li { margin-top: 6px; }
-    .about strong { color: var(--text); font-weight: 600; }
     footer { margin-top: 28px; font-size: .85rem; color: var(--muted); }
   </style>
 </head>
@@ -126,14 +159,18 @@
         <h1>seuza.ch</h1>
       </header>
       <p>seuza.ch ist das Lab von <a href="https://martinweber.com/" rel="author">Martin Weber</a>.</p>
-      <nav class="links" aria-label="Projekte">
-        <a class="cta" href="https://zahlenquadrat.ch/">➡ Zahlenquadrate lernen!</a>
-        <a class="cta" href="https://meinwuns.ch/">➡ meinwuns.ch</a>
+      <nav aria-label="Projekte">
+        <ul class="projects">
+          <li>
+            <a class="cta" href="https://zahlenquadrat.ch/">➡ Zahlenquadrate lernen!</a>
+            <p class="about">Zahlenquadrate spielerisch lernen und üben.</p>
+          </li>
+          <li>
+            <a class="cta" href="https://meinwuns.ch/">➡ meinwuns.ch</a>
+            <p class="about">Wunschlisten erstellen und mit Familie und Freunden teilen.</p>
+          </li>
+        </ul>
       </nav>
-      <ul class="about">
-        <li><strong>zahlenquadrat.ch:</strong> Zahlenquadrate spielerisch lernen und üben.</li>
-        <li><strong>meinwuns.ch:</strong> Wunschlisten erstellen und mit Familie und Freunden teilen.</li>
-      </ul>
       <footer>&copy; Martin Weber</footer>
     </article>
   </main>
