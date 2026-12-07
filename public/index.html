@@ -88,9 +88,14 @@
     p { font-size: 1.15rem; }
     a { color: var(--accent); text-decoration: none; }
     a:hover, a:focus-visible { text-decoration: underline; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
     .cta {
       display: inline-block;
-      margin-top: 28px;
       padding: 12px 20px;
       border-radius: 10px;
       background: var(--accent);
@@ -113,7 +118,10 @@
         <h1>seuza.ch</h1>
       </header>
       <p>seuza.ch ist das Lab von <a href="https://martinweber.com/" rel="author">Martin Weber</a>.</p>
-      <a class="cta" href="https://zahlenquadrat.ch/">➡ Zahlenquadrate lernen!</a>
+      <nav class="links" aria-label="Projekte">
+        <a class="cta" href="https://zahlenquadrat.ch/">➡ Zahlenquadrate lernen!</a>
+        <a class="cta" href="https://meinwuns.ch/">➡ meinwuns.ch</a>
+      </nav>
       <footer>&copy; Martin Weber</footer>
     </article>
   </main>
